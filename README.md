@@ -1,7 +1,17 @@
-# Golden Acre — a four-season gardening game
+# golden-acre-garden
 
-Plant, water, and harvest your way through four seasons. Earn 300 coins in
-40 days to become the village's Harvest Hero.
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/daring-otter-85/golden-acre-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/daring-otter-85/golden-acre-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+Golden Acre is a four-season gardening game: plant, water, and harvest your way through 40 days and 4 seasons. Earn 300 coins to become the village's Harvest Hero.
+
+## Run it
+
+```sh
+cd game && python3 -m http.server 8080
+# then open http://localhost:8080 in a desktop browser
+```
 
 ## How to play
 
@@ -17,22 +27,6 @@ Plant, water, and harvest your way through four seasons. Earn 300 coins in
   season calendar at the top tracks all 40 days across Spring, Summer,
   Autumn, and Winter.
 
-## Run it
-
-Serve `game/` with any static server and open `index.html` in a desktop
-browser — no build step, no network requests, all art and sound made in code.
-
-```sh
-cd game && python3 -m http.server 8080
-```
-
-Screenshot presets (used for the entry's screenshots, still the game's own
-code rendering a staged state):
-
-- `?shot=start` — title morning, first crops in the ground
-- `?shot=play` — a busy summer day, crops at every stage
-- `?shot=end` — the autumn harvest festival
-
 ## Balance
 
 - 6 crops, 18 plots (3 beds × 6), 40 days across 4 seasons of 10 days.
@@ -41,6 +35,15 @@ code rendering a staged state):
 - Rainy days water every crop for free; weeds sprout overnight on empty
   plots and block nothing but space — pull them with the Clear tool.
 - Goal: earn 300 coins from sales before winter ends.
+
+## Screenshots
+
+Screenshot presets (used for the entry's screenshots, still the game's own
+code rendering a staged state):
+
+- `?shot=start` — title morning, first crops in the ground
+- `?shot=play` — a busy summer day, crops at every stage
+- `?shot=end` — the autumn harvest festival
 
 ## Entry
 
